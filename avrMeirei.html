@@ -38,13 +38,13 @@
               <td>
                 ADD
                 <div>1</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>Rd ← Rd + Rr</span>
               </td>
               <td>
                 ADC
                 <div>1</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>Rd ← Rd + Rr + C</span>
               </td>
               <td></td>
@@ -52,7 +52,7 @@
               <td>
                 ADIW
                 <div>2</div>
-                <span>Rd,K</span>
+                <span>Rd, K</span>
                 <span>Rf ← Rf + K</span>
               </td>
               <td>
@@ -71,31 +71,31 @@
               <td>
                 SUB
                 <div>1</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>Rd ← Rd - Rr</span>
               </td>
               <td>
                 SBC
                 <div>1</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>Rd ← Rd - Rr - C</span>
               </td>
               <td>
                 SUBI
                 <div>1</div>
-                <span>Rd,K</span>
+                <span>Rd, K</span>
                 <span>Rd ← Rd - K</span>
               </td>
               <td>
                 SBCI
                 <div>1</div>
-                <span>Rd,K</span>
+                <span>Rd, K</span>
                 <span>Rd ← Rd - K - C</span>
               </td>
               <td>
                 SBIW
                 <div>2</div>
-                <span>Rd,K</span>
+                <span>Rd, K</span>
                 <span>Rf ← Rf - K</span>
               </td>
               <td>
@@ -114,14 +114,14 @@
               <td>
                 AND
                 <div>1</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>Rd ← Rd & Rr</span>
               </td>
               <td></td>
               <td>
                 ANDI
                 <div>1</div>
-                <span>Rd,K</span>
+                <span>Rd, K</span>
                 <span>Rd ← Rd & K</span>
               </td>
               <td></td>
@@ -137,14 +137,14 @@
               <td>
                 OR
                 <div>1</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>Rd ← Rd | Rr</span>
               </td>
               <td></td>
               <td>
                 ORI
                 <div>1</div>
-                <span>Rd,K</span>
+                <span>Rd, K</span>
                 <span>Rd ← Rd | K</span>
               </td>
               <td></td>
@@ -160,7 +160,7 @@
               <td>
                 EOR
                 <div>1</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>Rd ← Rd ^ Rr</span>
               </td>
               <td></td>
@@ -172,44 +172,12 @@
           </tbody>
         </table>
 
-        <!-- 複写 -->
-        <table>
-          <caption>複写</caption>
-          <thead>
-            <tr>
-              <th>命令</th>
-              <th>汎用間</th>
-              <th>16bit間</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>
-                複写
-              </td>
-              <td>
-                MOV
-                <div>1</div>
-                <span>Rd,Rr</span>
-                <span>Rd ← Rr</span>
-              </td>
-              <td>
-                MOVW
-                <div>1</div>
-                <span>Rfd,Rfr</span>
-                <span>Rfd ← Rfr</span>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-
         <!-- 各種 -->
         <table>
           <caption>各種</caption>
           <thead>
             <tr>
               <th></th>
-              <th>即値</th>
               <th>ニブル</th>
               <th>論理反転</th>
               <th>2の補数</th>
@@ -219,12 +187,6 @@
           <tbody>
             <td>
 
-            </td>
-            <td>
-              LDI
-              <div>1</div>
-              <span>Rd,K</span>
-              <span>Rd ← K</span>
             </td>
             <td>
               SWAP
@@ -332,19 +294,19 @@
               <td>
                 MUL
                 <div>2</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>ML ← Rd * Rr</span>
               </td>
               <td>
                 MULS
                 <div>2</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>ML ← Rd * Rr</span>
               </td>
               <td>
                 MULSU
                 <div>2</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>ML ← Rd * Rr</span>
               </td>
             </tr>
@@ -357,19 +319,19 @@
               <td>
                 FMUL
                 <div>2</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>ML ← (Rd * Rr) &#x3c;&#x3c; 1</span>
               </td>
               <td>
                 FMULS
                 <div>2</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>ML ← (Rd * Rr) &#x3c;&#x3c; 1</span>
               </td>
               <td>
                 FMULSU
                 <div>2</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>ML ← (Rd * Rr) &#x3c;&#x3c; 1</span>
               </td>
             </tr>
@@ -398,7 +360,7 @@
               <td>
                 CBR
                 <div>1</div>
-                <span>Rd,K</span>
+                <span>Rd, K</span>
                 <span>Rd ← Rd & ~K</span>
               </td>
               <td>
@@ -410,13 +372,13 @@
               <td>
                 BLD
                 <div>1</div>
-                <span>Rd,b</span>
+                <span>Rd, b</span>
                 <span>Rd(b) ← T</span>
               </td>
               <td>
                 SBRC
-                <div>12</div>
-                <span>Rd,b</span>
+                <div>123</div>
+                <span>Rd, b</span>
                 <span>Rd(b)==0&&PC+=2·3</span>
               </td>
             </tr>
@@ -425,7 +387,7 @@
               <td>
                 SBR
                 <div>1</div>
-                <span>Rd,K</span>
+                <span>Rd, K</span>
                 <span>Rd ← Rd | K</span>
               </td>
               <td>
@@ -437,15 +399,35 @@
               <td>
                 BST
                 <div>1</div>
-                <span>Rd,b</span>
+                <span>Rd, b</span>
                 <span>T ← Rd(b)</span>
               </td>
               <td>
                 SBRS
-                <div>12</div>
-                <span>Rd,b</span>
+                <div>123</div>
+                <span>Rd, b</span>
                 <span>Rd(b)==1&&PC+=2·3</span>
               </td>
+          </tbody>
+        </table>
+        <table>
+          <caption>即値</caption>
+          <thead>
+            <tr>
+              <th></th>
+              <th>即値</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td>
+                LDI
+                <div>1</div>
+                <span>Rd, K</span>
+                <span>Rd ← K</span>
+              </td>
+            </tr>
           </tbody>
         </table>
         <table>
@@ -467,26 +449,56 @@
               <td>
                 CP
                 <div>1</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>Rd - Rr</span>
               </td>
               <td>
                 CPC
                 <div>1</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>Rd - Rr</span>
               </td>
               <td>
                 CPI
                 <div>1</div>
-                <span>Rd,K</span>
+                <span>Rd, K</span>
                 <span>Rd - K</span>
               </td>
               <td>
                 CPSE
                 <div>123</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>Rd==Rr&&PC+=2·3</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+                <!-- 複写 -->
+        <table>
+          <caption>複写</caption>
+          <thead>
+            <tr>
+              <th>命令</th>
+              <th>汎用間</th>
+              <th>16bit間</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                複写
+              </td>
+              <td>
+                MOV
+                <div>1</div>
+                <span>Rd, Rr</span>
+                <span>Rd ← Rr</span>
+              </td>
+              <td>
+                MOVW
+                <div>1</div>
+                <span>Rfd,Rfr</span>
+                <span>Rfd ← Rfr</span>
               </td>
             </tr>
           </tbody>
@@ -513,31 +525,174 @@
               <td>
                 CP
                 <div>1</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>Rd - Rr</span>
               </td>
               <td>
                 CPC
                 <div>1</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>Rd - Rr</span>
               </td>
               <td>
                 CPI
                 <div>1</div>
-                <span>Rd,K</span>
+                <span>Rd, K</span>
                 <span>Rd - K</span>
               </td>
               <td>
                 CPSE
                 <div>123</div>
-                <span>Rd,Rr</span>
+                <span>Rd, Rr</span>
                 <span>Rd==Rr&&PC+=2·3</span>
               </td>
             </tr>
           </tbody>
         </table>
       </details> -->
+      <!-- <details open="true" id="I/O">
+        <summary>I/O</summary>
+
+      </details> -->
+      <details open="true" id="データ空間">
+
+        <summary>データ空間</summary>
+        <table>
+          <caption>
+            データ空間
+          </caption>
+          <thead>
+            <tr>
+              <th>命令</th>
+              <th>XYZ間接</th>
+              <th>XYZ間接増減</th>
+              <th>XYZ間接変位</th>
+              <th>直接</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                データ空間取得
+              </td>
+              <td>
+                LD
+                <div>2</div>
+                <span>Rd, X·Y·Z</span>
+                <span>Rd ← DS(X·Y·Z)</span>
+              </td>
+              <td>
+                LD
+                <div>2</div>
+                <span>Rd, -X·-Y·-Z·X+·Y+·Z+</span>
+                <span>Rd ← DS(X·Y·Z) XYZ±1</span>
+              </td>
+              <td>
+                LDD
+                <div>2</div>
+                <span>Rd, Y+q·Z+q</span>
+                <span>Rd ← DS(X·Y·Z), XYZ+q</span>
+              </td>
+              <td>
+                LDS
+                <div>2</div>
+                <span>Rd, k</span>
+                <span>Rd ← DS(k)</span>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                データ空間設定
+              </td>
+              <td>
+                ST
+                <div>2</div>
+                <span>X·Y·Z, Rr</span>
+                <span>DS(X·Y·Z) ← Rd</span>
+              </td>
+              <td>
+                ST
+                <div>2</div>
+                <span>-X·-Y·-Z·X+·Y+·Z+, Rr</span>
+                <span>DS(X·Y·Z) XYZ±1 ← Rd</span>
+              </td>
+              <td>
+                STD
+                <div>2</div>
+                <span>Y+q·Z+q, Rr</span>
+                <span>DS(X·Y·Z) ← Rd, XYZ+q</span>
+              </td>
+              <td>
+                STS
+                <div>2</div>
+                <span>k, Rr</span>
+                <span>DS(k) ← Rd</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <table>
+          <caption>I/O</caption>
+          <thead>
+            <tr>
+              <th>命令</th>
+              <th>入出力</th>
+              <th>ﾋﾞｯﾄｽｷｯﾌﾟ</th>
+              <th>ビット設定</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                0
+              </td>
+              <td>
+                IN
+                <div>1</div>
+                <span>Rd, A</span>
+                <span>Rd ← IO(A)</span>
+              </td>
+              <td>
+                SBIC
+                <div>123</div>
+                <span>A, b</span>
+                <span>IO(A,b)==0&&PC+=2·3</span>
+              </td>
+              <td>
+                CBI
+                <div>2</div>
+                <span>A, b</span>
+                <span>IO(A,b) ← 0</span>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                1
+              </td>
+              <td>
+                OUT
+                <div>1</div>
+                <span>A, Rr</span>
+                <span>IO(A) ← Rd</span>
+              </td>
+              <td>
+                SBIS
+                <div>123</div>
+                <span>A, b</span>
+                <span>IO(A,b)==1 && PC+=2·3</span>
+              </td>
+              <td>
+                SBI
+                <div>2</div>
+                <span>A, b</span>
+                <span>IO(A,b) ← 1</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      
+      </details>
       <details open="true" id="SREG">
         <summary>SREG</summary>
 
@@ -568,7 +723,7 @@
               <td>
                 BRBC
                 <div>12</div>
-                <span>s,k</span>
+                <span>s, K</span>
                 <span>SREG(s) == 0</span>
               </td>
               <td>
@@ -630,7 +785,7 @@
               <td>
                 BRBS
                 <div>12</div>
-                <span>s,k</span>
+                <span>s, K</span>
                 <span>SREG(s) == 1</span>
               </td>
               <td>
@@ -871,19 +1026,19 @@
               </td>
               <td>
                 RJMP
-                <div>3</div>
+                <div>2</div>
                 <span>k</span>
                 <span>PC ← PC + k + 1</span>
               </td>
               <td>
                 IJMP
-                <div>3</div>
+                <div>2</div>
                 <span></span>
                 <span>PC ← Z</span>
               </td>
               <td>
                 EIJMP
-                <div>3</div>
+                <div>-</div>
                 <span></span>
                 <span>PC ← Z , EIND</span>
               </td>
@@ -895,7 +1050,7 @@
               </td>
               <td>
                 CALL
-                <div>3</div>
+                <div>4</div>
                 <span>k</span>
                 <span>PC ← k</span>
               </td>
@@ -913,7 +1068,7 @@
               </td>
               <td>
                 EICALL
-                <div>3</div>
+                <div>-</div>
                 <span></span>
                 <span>PC ← Z , EIND</span>
               </td>
@@ -953,148 +1108,36 @@
         </table>
 
       </details>
-      <!-- <details open="true" id="I/O">
-        <summary>I/O</summary>
-
-      </details> -->
-      <details open="true" id="データ空間">
-
-        <summary>データ空間</summary>
+      <details open="true" id="スタック">
+        <summary>スタック</summary>
         <table>
-          <caption>
-            データ空間
-          </caption>
           <thead>
             <tr>
               <th>命令</th>
-              <th>XYZ間接</th>
-              <th>XYZ間接増減</th>
-              <th>XYZ間接変位</th>
-              <th>直接</th>
+              <th></th>
             </tr>
           </thead>
           <tbody>
             <tr>
+              <td></td>
               <td>
-                データ空間取得
-              </td>
-              <td>
-                LD
+                PUSH
                 <div>2</div>
-                <span>Rd, X·Y·Z</span>
-                <span>Rd ← DS(X·Y·Z)</span>
-              </td>
-              <td>
-                LD
-                <div>2</div>
-                <span>Rd, -X·-Y·-Z·X+·Y+·Z+</span>
-                <span>Rd ← DS(X·Y·Z) XYZ±1</span>
-              </td>
-              <td>
-                LDD
-                <div>2</div>
-                <span>Rd, Y+q·Z+q</span>
-                <span>Rd ← DS(X·Y·Z), XYZ+q</span>
-              </td>
-              <td>
-                LDS
-                <div>2</div>
-                <span>Rd, k</span>
-                <span>Rd ← DS(k)</span>
+                <span>Rr</span>
+                <span>STACK ← Rr</span>
               </td>
             </tr>
             <tr>
+              <td></td>
               <td>
-                データ空間設定
-              </td>
-              <td>
-                ST
+                POP
                 <div>2</div>
-                <span>X·Y·Z, Rd</span>
-                <span>DS(X·Y·Z) ← Rd</span>
-              </td>
-              <td>
-                ST
-                <div>2</div>
-                <span>-X·-Y·-Z·X+·Y+·Z+, Rd</span>
-                <span>DS(X·Y·Z) XYZ±1 ← Rd</span>
-              </td>
-              <td>
-                STD
-                <div>2</div>
-                <span>Y+q·Z+q, Rd</span>
-                <span>DS(X·Y·Z) ← Rd, XYZ+q</span>
-              </td>
-              <td>
-                STS
-                <div>2</div>
-                <span>k, Rd</span>
-                <span>DS(k) ← Rd</span>
+                <span>Rd</span>
+                <span>Rd ← STACK</span>
               </td>
             </tr>
           </tbody>
         </table>
-
-        <table>
-          <caption>I/O</caption>
-          <thead>
-            <tr>
-              <th>命令</th>
-              <th>入出力</th>
-              <th>ﾋﾞｯﾄｽｷｯﾌﾟ</th>
-              <th>ビット設定</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>
-                0
-              </td>
-              <td>
-                IN
-                <div>1</div>
-                <span>Rd, A</span>
-                <span>Rd ← IO(A)</span>
-              </td>
-              <td>
-                SBIC
-                <div>1</div>
-                <span>A,b</span>
-                <span>IO(A,b)==0&&PC+=2·3</span>
-              </td>
-              <td>
-                CBI
-                <div>1</div>
-                <span>A,b</span>
-                <span>IO(A,b) ← 0</span>
-              </td>
-            </tr>
-            <tr>
-              <td>
-                1
-              </td>
-              <td>
-                OUT
-                <div>1</div>
-                <span>A, Rd</span>
-                <span>IO(A) ← Rd</span>
-              </td>
-              <td>
-                SBIS
-                <div>1</div>
-                <span>A,b</span>
-                <span>IO(A,b)==1 && PC+=2·3</span>
-              </td>
-              <td>
-                SBI
-                <div>1</div>
-                <span>A,b</span>
-                <span>IO(A,b) ← 1</span>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      
       </details>
       <details open="true" id="プログラム空間">
         <summary>プログラム空間</summary>
@@ -1172,37 +1215,6 @@
                 <div>-</div>
                 <span>Z+</span>
                 <span>PS(RAMPZ:Z) ← ML Z += 1</span>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </details>
-      <details open="true" id="スタック">
-        <summary>スタック</summary>
-        <table>
-          <thead>
-            <tr>
-              <th>命令</th>
-              <th></th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td></td>
-              <td>
-                PUSH
-                <div>1</div>
-                <span>Rr</span>
-                <span>STACK ← Rr</span>
-              </td>
-            </tr>
-            <tr>
-              <td></td>
-              <td>
-                POP
-                <div>2</div>
-                <span>Rd</span>
-                <span>Rd ← STACK</span>
               </td>
             </tr>
           </tbody>
