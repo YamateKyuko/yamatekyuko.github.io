@@ -148,6 +148,7 @@ main {
     }
     .inside, .outside {
       clip-path: inset(0);
+      /* clip-path: none; */
       .left, .center, .right {
         height: 100vmax;
       }
@@ -235,7 +236,7 @@ main {
   0% {clip-path: inset(-200vmax);}
   50% {clip-path: inset(-200vmax);}
   75% {clip-path: inset(-100vmax);}
-  100% {clip-path: inset(0vmax);}
+  /* 100% {clip-path: inset(0);} */
 }
 
 @keyframes tilt {
