@@ -95,7 +95,7 @@ body {
 }
 
 .header {
-  height: calc(100vh - 11.5rem);
+  height: calc(100svh - 11.5rem);
   min-height: 16rem;
   display: flex;
   align-items: center;
@@ -131,12 +131,13 @@ main {
 }
 
 .space {
-  height: 2rem;
+  height: calc(2rem + (100lvh - 100svh));
   display: block;
 }
 
 .c {
   text-align: right;
+  margin-top: 2rem;
 }
 
 .ld {
